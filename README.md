@@ -2,8 +2,13 @@
 
 Aplicación de realidad virtual para Android con **Google Cardboard**. El jugador recorre un terreno, recoge objetos mirándolos y puede recuperarlos mirando un objeto especial.
 
-- **APK:** [`Cardboard.apk`](Build/Cardboard.apk) <!-- ajustar la ruta -->
-- **Vídeo:** [ver demostración](ENLACE_AL_VIDEO)
+- **Vídeo:**
+
+
+
+https://github.com/user-attachments/assets/a105221a-9a13-4cb2-9dc5-3b232abd7bc8
+
+
 
 ## Enunciado
 
@@ -81,11 +86,11 @@ android.useAndroidX=true
 
 | Script | Va en | Función |
 |---|---|---|
-| [`IGazeTarget.cs`](Assets/Scripts/IGazeTarget.cs) | — | Interfaz para los objetos que reaccionan a la mirada (`OnGazeEnter`, `OnGazeStay`, `OnGazeExit`) |
-| [`GazePointer.cs`](Assets/Scripts/GazePointer.cs) | Cámara | Raycast desde la cámara hacia donde se mira; avisa al `IGazeTarget` que haya delante |
-| [`GazeWalk.cs`](Assets/Scripts/GazeWalk.cs) | Player | Desplazamiento con la vista o con mando |
-| [`Collectible.cs`](Assets/Scripts/Collectible.cs) | Esferas | Se recoge al mirarlo estando cerca; también vuela hacia el jugador al recuperarlo |
-| [`Recaller.cs`](Assets/Scripts/Recaller.cs) | Objeto recuperador | Punto 3 |
+| [`IGazeTarget.cs`](Scripts/IGazeTarget.cs) | — | Interfaz para los objetos que reaccionan a la mirada (`OnGazeEnter`, `OnGazeStay`, `OnGazeExit`) |
+| [`GazePointer.cs`](Scripts/GazePointer.cs) | Cámara | Raycast desde la cámara hacia donde se mira; avisa al `IGazeTarget` que haya delante |
+| [`GazeWalk.cs`](Scripts/GazeWalk.cs) | Player | Desplazamiento con la vista o con mando |
+| [`Collectible.cs`](Collectible.cs) | Esferas | Se recoge al mirarlo estando cerca; también vuela hacia el jugador al recuperarlo |
+| [`Recaller.cs`](Scripts/Recaller.cs) | Objeto recuperador | Punto 3 |
 
 **Diseño.** La detección de la mirada está separada de lo que hace cada objeto. `GazePointer` no sabe nada de recolectables: solo lanza el rayo y llama a la interfaz `IGazeTarget`. Cada objeto decide cómo reaccionar. Así el recuperador del punto 3 se añadió sin tocar el puntero.
 
