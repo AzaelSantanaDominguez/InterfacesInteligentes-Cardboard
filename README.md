@@ -89,7 +89,7 @@ android.useAndroidX=true
 | [`IGazeTarget.cs`](Scripts/IGazeTarget.cs) | — | Interfaz para los objetos que reaccionan a la mirada (`OnGazeEnter`, `OnGazeStay`, `OnGazeExit`) |
 | [`GazePointer.cs`](Scripts/GazePointer.cs) | Cámara | Raycast desde la cámara hacia donde se mira; avisa al `IGazeTarget` que haya delante |
 | [`GazeWalk.cs`](Scripts/GazeWalk.cs) | Player | Desplazamiento con la vista o con mando |
-| [`Collectible.cs`](Collectible.cs) | Esferas | Se recoge al mirarlo estando cerca; también vuela hacia el jugador al recuperarlo |
+| [`Collectible.cs`](Scripts/Collectible.cs) | Esferas | Se recoge al mirarlo estando cerca; también vuela hacia el jugador al recuperarlo |
 | [`Recaller.cs`](Scripts/Recaller.cs) | Objeto recuperador | Punto 3 |
 
 **Diseño.** La detección de la mirada está separada de lo que hace cada objeto. `GazePointer` no sabe nada de recolectables: solo lanza el rayo y llama a la interfaz `IGazeTarget`. Cada objeto decide cómo reaccionar. Así el recuperador del punto 3 se añadió sin tocar el puntero.
