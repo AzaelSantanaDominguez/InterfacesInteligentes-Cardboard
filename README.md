@@ -6,7 +6,9 @@ Aplicación de realidad virtual para Android con **Google Cardboard**. El jugado
 
 
 
-https://github.com/user-attachments/assets/a105221a-9a13-4cb2-9dc5-3b232abd7bc8
+
+Uploading Screenrecorder-2026-12-13-12-06-27-499.mp4…
+
 
 
 
