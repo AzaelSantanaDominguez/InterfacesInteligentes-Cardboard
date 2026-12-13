@@ -7,7 +7,7 @@ Aplicación de realidad virtual para Android con **Google Cardboard**. El jugado
 
 
 
-Uploading Screenrecorder-2026-12-13-12-06-27-499.mp4…
+Uploading Screenrecorder-2026-12-13-12-06-27-499.mp4
 
 
 
